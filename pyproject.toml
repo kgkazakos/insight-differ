@@ -31,7 +31,7 @@ dependencies = [
 [project.optional-dependencies]
 openai    = ["openai>=1.0"]
 anthropic = ["anthropic>=0.25"]
-gemini    = ["google-genai>=1.47.0"]
+gemini    = ["google-genai>=2.34.0"]
 dev       = ["pytest>=7.4", "ruff>=0.4"]
 
 [project.scripts]
